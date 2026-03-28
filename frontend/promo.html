@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Promos - Robert Morse Empire</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-body">
+  <div class="bg-overlay"></div>
+
+  <div class="page-wrapper">
+    <div class="glass-card page-panel">
+      <div class="page-head">
+        <div>
+          <h1>Promotions</h1>
+          <p>Check the latest player promo offers and bonuses.</p>
+        </div>
+        <a class="back-link" href="dashboard.html">
+          <button class="secondary-btn" type="button">Back to Dashboard</button>
+        </a>
+      </div>
+
+      <div class="promo-grid">
+        <div class="promo-card">
+          <div class="promo-badge">Welcome Offer</div>
+          <h3>New Player Bonus</h3>
+          <p>Ask an agent about the current new player bonus for your selected game platform.</p>
+          <button class="secondary-btn" type="button">Ask Agent</button>
+        </div>
+
+        <div class="promo-card">
+          <div class="promo-badge">Weekend Special</div>
+          <h3>Weekend Reload</h3>
+          <p>Weekend deposits may qualify for extra promotional credit depending on the game.</p>
+          <button class="secondary-btn" type="button">View Details</button>
+        </div>
+
+        <div class="promo-card">
+          <div class="promo-badge">VIP</div>
+          <h3>VIP Boost</h3>
+          <p>Frequent players can ask support for custom promo opportunities and account review.</p>
+          <button class="secondary-btn" type="button">Contact Support</button>
+        </div>
+      </div>
+
+      <p class="footer-note">
+        Promo values and eligibility can vary. Contact live chat for exact details.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    const stored = localStorage.getItem("rme_user");
+    if (!stored) {
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
+</html>

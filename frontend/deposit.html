@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deposit Tags</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <h1>Deposit Tags</h1>
+
+    <div style="margin-bottom: 16px;">
+      <button id="backBtn" type="button">Back to Dashboard</button>
+    </div>
+
+    <div style="margin-bottom: 16px;">
+      <button id="chimeBtn" type="button">Chime</button>
+      <button id="cashappBtn" type="button">Cash App</button>
+    </div>
+
+    <div id="paymentDisplay" style="display:none; border:1px solid #ccc; padding:16px;">
+<h2 id="methodTitle" style="color:black;"></h2>
+<p style="color:black;"><strong>Tag:</strong> <span id="paymentTag"></span></p>
+      <img id="paymentQr" src="" alt="QR Code" style="max-width: 220px; display:none;" />
+    </div>
+
+    <p id="depositMessage"></p>
+  </div>
+
+  <script src="deposit.js"></script>
+</body>
+</html>

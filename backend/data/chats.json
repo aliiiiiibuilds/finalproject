@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1774535018968,
+    "playerId": 1774524641006,
+    "sender": "agent",
+    "message": "hi",
+    "createdAt": "2026-03-26T14:23:38.968Z"
+  },
+  {
+    "id": 1774535683536,
+    "playerId": 1774524641006,
+    "sender": "player",
+    "message": "hi",
+    "createdAt": "2026-03-26T14:34:43.536Z"
+  },
+  {
+    "id": 1774535689868,
+    "playerId": 1774524641006,
+    "sender": "player",
+    "message": "can you unlock my account please",
+    "createdAt": "2026-03-26T14:34:49.868Z"
+  },
+  {
+    "id": 1774535699427,
+    "playerId": 1774524641006,
+    "sender": "agent",
+    "message": "no i cant",
+    "createdAt": "2026-03-26T14:34:59.427Z"
+  },
+  {
+    "id": 1774537803601,
+    "playerId": 1774524641006,
+    "sender": "player",
+    "message": "hey",
+    "createdAt": "2026-03-26T15:10:03.601Z"
+  },
+  {
+    "id": 1774564914628,
+    "playerId": 1774525774024,
+    "sender": "player",
+    "message": "hi mr agent",
+    "createdAt": "2026-03-26T22:41:54.628Z"
+  },
+  {
+    "id": 1774564940987,
+    "playerId": 1774525774024,
+    "sender": "agent",
+    "message": "hey nigglet",
+    "createdAt": "2026-03-26T22:42:20.987Z"
+  }
+]

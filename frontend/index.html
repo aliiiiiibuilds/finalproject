@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Robert Morse Empire</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-body auth-page">
+  <div class="bg-overlay"></div>
+
+  <main class="auth-wrapper">
+    <section class="glass-card auth-card">
+      <div class="brand-top">
+        <div class="mini-badge">🎰 Slots • Sweepstakes • Promotions</div>
+        <h1>Robert Morse Empire</h1>
+        <p class="subtitle">
+          Juwa • FireKirin • Orion Stars • GameVault
+        </p>
+      </div>
+
+      <div class="tab-switch">
+        <button id="loginTab" class="tab-btn active" type="button">Login</button>
+        <button id="signupTab" class="tab-btn" type="button">Sign Up</button>
+      </div>
+
+      <div id="messageBox" class="message-box hidden"></div>
+
+      <form id="loginForm" class="auth-form active" autocomplete="off">
+        <label>Username</label>
+        <input id="loginUsername" type="text" placeholder="Enter username" required />
+
+        <label>PIN</label>
+        <input id="loginPin" type="password" placeholder="Enter PIN" required />
+
+        <button class="primary-btn glow-btn" type="submit">Login</button>
+      </form>
+
+      <form id="signupForm" class="auth-form" autocomplete="off">
+        <label>Username</label>
+        <input id="signupUsername" type="text" placeholder="Choose username" required />
+
+        <label>PIN</label>
+        <input id="signupPin" type="password" placeholder="Create PIN" required />
+
+        <label>Repeat PIN</label>
+        <input id="signupPinRepeat" type="password" placeholder="Repeat PIN" required />
+
+        <button class="primary-btn glow-btn" type="submit">Create Account</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

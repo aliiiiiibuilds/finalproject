@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent Payments</title>
+</head>
+<body>
+  <h1>Agent Payments</h1>
+
+  <button id="agentLogoutBtn" type="button">Logout</button>
+
+  <h2>Deposit - Chime</h2>
+  <form id="depositChimeForm">
+    <input type="text" id="depositChimeTag" placeholder="Deposit Chime Tag" />
+    <input type="text" id="depositChimeQr" placeholder="Deposit Chime QR Path" />
+    <button type="submit">Save Deposit Chime</button>
+  </form>
+
+  <h2>Deposit - Cash App</h2>
+  <form id="depositCashappForm">
+    <input type="text" id="depositCashappTag" placeholder="Deposit Cash App Tag" />
+    <input type="text" id="depositCashappQr" placeholder="Deposit Cash App QR Path" />
+    <button type="submit">Save Deposit Cash App</button>
+  </form>
+
+  <h2>Redeem - Chime</h2>
+  <form id="redeemChimeForm">
+    <input type="text" id="redeemChimeTag" placeholder="Redeem Chime Tag" />
+    <input type="text" id="redeemChimeQr" placeholder="Redeem Chime QR Path" />
+    <button type="submit">Save Redeem Chime</button>
+  </form>
+
+  <h2>Redeem - Cash App</h2>
+  <form id="redeemCashappForm">
+    <input type="text" id="redeemCashappTag" placeholder="Redeem Cash App Tag" />
+    <input type="text" id="redeemCashappQr" placeholder="Redeem Cash App QR Path" />
+    <button type="submit">Save Redeem Cash App</button>
+  </form>
+
+  <p id="paymentMessage"></p>
+
+  <script src="agent-payments.js"></script>
+</body>
+</html>

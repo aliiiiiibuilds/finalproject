@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1774524641006,
+    "username": "123123",
+    "pinHash": "$2b$10$Q5Zp5n8GoG40n.bJuzD0/e1jZXt2rzxgtWdro85OIjXlWYryZMLeG",
+    "role": "player",
+    "locked": false,
+    "createdByAgent": false,
+    "createdAt": "2026-03-26T11:30:41.006Z"
+  },
+  {
+    "id": 1774525165563,
+    "username": "1234",
+    "pinHash": "$2b$10$FQt6KuiJ7YZZU3hy6np8KupITzZcINMiu0SAtmRRefOREZsJXur9G",
+    "role": "player",
+    "locked": false,
+    "createdByAgent": true,
+    "createdAt": "2026-03-26T11:39:25.563Z"
+  },
+  {
+    "id": 1774525774024,
+    "username": "123",
+    "pinHash": "$2b$10$AzxJHjAcxlvh6udXCt.5.eppAQP3fKZnO05SlNjSHc/g9nHfGVfIm",
+    "role": "player",
+    "locked": false,
+    "createdByAgent": true,
+    "createdAt": "2026-03-26T11:49:34.024Z"
+  },
+  {
+    "id": 1774700903105,
+    "username": "nikki_brad",
+    "pinHash": "$2b$10$sr6TiQ6OkuX.g8cyjvLn7OkCwd3/Bph715L0ZQBWyomoCjJJnhIzy",
+    "role": "player",
+    "locked": false,
+    "createdByAgent": true,
+    "createdAt": "2026-03-28T12:28:23.105Z"
+  },
+  {
+    "id": 1774700942615,
+    "username": "nikki_brad1",
+    "pinHash": "$2b$10$tMi/TFLQFPFpn66Um3uvfuJvTy73q2iFXVRYJwVIUUTxqmQKKW3..",
+    "role": "player",
+    "locked": false,
+    "createdByAgent": true,
+    "createdAt": "2026-03-28T12:29:02.615Z"
+  }
+]

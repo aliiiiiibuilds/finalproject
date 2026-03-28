@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Redeem Tags</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-body">
+  <div class="bg-overlay"></div>
+
+  <div class="page-wrapper">
+    <div class="glass-card topbar">
+      <div class="brand-block">
+        <h2>Robert Morse Empire</h2>
+        <p>Redeem Tags • Fast Access • Agent Controlled</p>
+      </div>
+
+      <div class="topbar-right">
+        <button id="backBtn" class="small-btn" type="button">Back to Dashboard</button>
+      </div>
+    </div>
+
+    <div class="glass-card panel">
+      <h1 class="page-title">Redeem Tags</h1>
+      <p class="page-subtitle">Choose your method to view the redeem tag and QR.</p>
+
+      <div class="action-row" style="margin-top: 20px; margin-bottom: 20px;">
+        <button id="chimeBtn" class="method-btn" type="button">Chime</button>
+        <button id="cashappBtn" class="method-btn" type="button">Cash App</button>
+      </div>
+
+      <div id="paymentDisplay" class="payment-display" style="display:none;">
+        <h2 id="methodTitle"></h2>
+        <p class="message-text"><strong>Tag:</strong> <span id="paymentTag"></span></p>
+        <img id="paymentQr" class="qr-image" src="" alt="QR Code" style="display:none;" />
+      </div>
+
+      <p id="redeemMessage" class="helper-text" style="margin-top:16px;"></p>
+    </div>
+  </div>
+
+  <script src="redeem.js"></script>
+</body>
+</html>

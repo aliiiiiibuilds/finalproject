@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent Players</title>
+</head>
+<body>
+  <h1>Players</h1>
+  <a href="agent-chat.html">Open Agent Chat</a>
+
+  <button id="agentLogoutBtn">Logout</button>
+
+  <h2>Create Player</h2>
+  <form id="createPlayerForm">
+    <input type="text" id="newUsername" placeholder="Username" required />
+    <input type="text" id="newPin" placeholder="PIN" required />
+    <button type="submit">Create Player</button>
+  </form>
+
+  <p id="createPlayerMessage"></p>
+
+  <h2>Players List</h2>
+  <div id="playersList"></div>
+
+  <script src="agent-players.js"></script>
+</body>
+</html>

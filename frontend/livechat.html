@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Chat</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <h1>Live Chat</h1>
+
+    <div style="margin-bottom: 16px;">
+      <button id="backBtn" type="button">Back to Dashboard</button>
+    </div>
+
+    <div id="chatBox" style="border:1px solid #ccc; min-height:300px; padding:12px; margin-bottom:12px;"></div>
+
+    <form id="chatForm">
+      <input type="text" id="chatInput" placeholder="Type your message..." required style="width: 70%;" />
+      <button type="submit">Send</button>
+    </form>
+
+    <p id="chatMessage"></p>
+  </div>
+
+  <script src="livechat.js"></script>
+</body>
+</html>

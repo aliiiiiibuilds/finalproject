@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent Live Chat</title>
+</head>
+<body>
+  <h1>Agent Live Chat</h1>
+
+  <button id="agentLogoutBtn" type="button">Logout</button>
+
+  <div style="display:flex; gap:20px; margin-top:20px;">
+    <div style="width:30%;">
+      <h2>Players</h2>
+      <div id="playersList" style="border:1px solid #ccc; min-height:400px; padding:10px;"></div>
+    </div>
+
+    <div style="width:70%;">
+      <h2 id="chatTitle">Select a player</h2>
+
+      <div id="chatBox" style="border:1px solid #ccc; min-height:300px; padding:12px; margin-bottom:12px;"></div>
+
+      <form id="chatForm">
+        <input
+          type="text"
+          id="chatInput"
+          placeholder="Type your reply..."
+          required
+          style="width:70%;"
+        />
+        <button type="submit">Send</button>
+      </form>
+
+      <p id="chatMessage"></p>
+    </div>
+  </div>
+
+  <script src="agent-chat.js"></script>
+</body>
+</html>
