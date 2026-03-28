@@ -16,10 +16,11 @@ async function loadPlayers() {
     const players = await res.json();
 
     playersList.innerHTML = "";
+    console.log(players);
 
     players.forEach((player) => {
       const wrapper = document.createElement("div");
-      wrapper.style.border = "1px solid #ccc";
+      wrapper.className = "player-box";
       wrapper.style.padding = "10px";
       wrapper.style.marginBottom = "10px";
 

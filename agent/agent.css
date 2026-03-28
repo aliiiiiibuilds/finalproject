@@ -1,0 +1,113 @@
+/* ===== BACKGROUND ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #140028, #2a0045);
+  color: white;
+}
+
+/* ===== WRAPPER ===== */
+.page-wrapper {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+/* ===== TOPBAR ===== */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.subtitle {
+  opacity: 0.7;
+  font-size: 14px;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  background: linear-gradient(90deg, #8c2cf3, #d22fe6);
+}
+
+.btn-secondary {
+  background: rgba(255,255,255,0.2);
+}
+
+/* ===== CARDS ===== */
+.card {
+  background: rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* ===== FORM ===== */
+.input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+/* ===== PLAYER LIST ===== */
+.player-box {
+  background: rgba(255,255,255,0.1);
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.player-box button {
+  margin-top: 8px;
+}
+
+/* ===== FLEX ===== */
+.row {
+  display: flex;
+  gap: 10px;
+}
+#playersList {
+  color: white;
+}
+
+.player-box {
+  background: rgba(0,0,0,0.4);
+  color: white;
+}
+#playersList {
+  display: block;
+  margin-top: 10px;
+}
+
+.player-box {
+  background: rgba(0,0,0,0.6);
+  color: white;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.player-box p {
+  margin: 4px 0;
+  color: white;
+}
+
+.player-box button {
+  margin-top: 8px;
+}

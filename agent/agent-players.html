@@ -1,28 +1,39 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Agent Players</title>
-</head>
 <body>
-  <h1>Players</h1>
-  <a href="agent-chat.html">Open Agent Chat</a>
+  <div class="bg-overlay"></div>
 
-  <button id="agentLogoutBtn">Logout</button>
+  <head>
+  <link rel="stylesheet" href="agent.css" />
+</head>
 
-  <h2>Create Player</h2>
-  <form id="createPlayerForm">
-    <input type="text" id="newUsername" placeholder="Username" required />
-    <input type="text" id="newPin" placeholder="PIN" required />
-    <button type="submit">Create Player</button>
-  </form>
+  <div class="page-wrapper">
+    <div class="glass topbar">
+      <div>
+        <div class="title">Agent Panel</div>
+        <div class="subtitle">Manage Players</div>
+      </div>
 
-  <p id="createPlayerMessage"></p>
+      <div class="row">
+        <a href="agent-chat.html"><button class="btn">Chat</button></a>
+        <a href="agent-payments.html"><button class="btn">Payments</button></a>
+        <button id="agentLogoutBtn" class="btn btn-secondary">Logout</button>
+      </div>
+    </div>
 
-  <h2>Players List</h2>
-  <div id="playersList"></div>
+    <div class="glass card">
+      <h2>Create Player</h2>
 
-  <script src="agent-players.js"></script>
+      <form id="createPlayerForm">
+        <input class="input" id="newUsername" placeholder="Username" />
+        <input class="input" id="newPin" placeholder="PIN" />
+        <button class="btn">Create</button>
+      </form>
+
+      <p id="createPlayerMessage"></p>
+    </div>
+
+    <div class="glass card">
+      <h2>Players</h2>
+      <div id="playersList"></div>
+    </div>
+  </div>
 </body>
-</html>
